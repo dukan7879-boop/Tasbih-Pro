@@ -1,0 +1,7 @@
+{
+  "appId": "com.graphicshop786.multitoolpro",
+  "appName": "Multi Tool Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "npmClient": "npm"
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Multi Tool Pro</string>
+    <string name="title_activity_main">Multi Tool Pro</string>
+    <string name="package_name">com.graphicshop786.multitoolpro</string>
+    <string name="custom_url_scheme">com.graphicshop786.multitoolpro</string>
+</resources>
